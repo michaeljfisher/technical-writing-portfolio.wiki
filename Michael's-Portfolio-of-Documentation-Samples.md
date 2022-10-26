@@ -14,7 +14,7 @@ Here is my documentation.
 ![This is a photo of a mountain](https://github.com/michaeljfisher/technical-writing-portfolio/blob/main/DSC_4353.jpg)
 
 <div align="left">
-   <a href="https://youtu.be/ZlNFpri-Y40" target="_blank">
+   <a href="https://youtu.be/ZlNFpri-Y40" target="_blank" rel="noopener">
       <img src="https://img.youtube.com/vi/ZlNFpri-Y40/0.jpg" style="width:100%;">
    </a>
 </div>
