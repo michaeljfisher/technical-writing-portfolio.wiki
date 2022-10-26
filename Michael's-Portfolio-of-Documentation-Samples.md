@@ -8,3 +8,5 @@ Here is my documentation.
 | col1 text |  col2 text | col3 text |
 
 ![This is a photo of a mountain](https://github.com/michaeljfisher/technical-writing-portfolio/blob/main/DSC_4353.jpg)
+
+[Contact me](mailto:michael@michaeljfisher.ca)
